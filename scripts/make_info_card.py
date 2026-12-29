@@ -13,7 +13,7 @@ CW = FS * 0.6
 KEYW = 10  # key column width in characters
 
 LINES = [
-    ("Role", "Technical Consultant @ XMA"),
+    ("Role", "Developer @ Dotslash"),
     ("Focus", "HaloPSA · SQL automation · Outlook-safe HTML"),
     ("Stack", "C# · ASP.NET Core · React · SQL"),
     ("Also", "JavaScript · Python · Node.js · Tailwind"),
@@ -22,7 +22,7 @@ LINES = [
     ("Shipped", "Locana · NHS ED Sim · Book Club"),
     ("Ways", "ITIL 4 · Scrum · REST API design"),
     ("Hobby", "Photography → @framedbysm"),
-    ("Web", "shivammissar.app"),
+    ("Web", "shivammissar.netlify.app"),
 ]
 
 

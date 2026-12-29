@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shivammissar.app"><img src="https://img.shields.io/badge/Portfolio-shivammissar.app-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://shivammissar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-shivammissar.netlify.app-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shivam-missar/"><img src="https://img.shields.io/badge/LinkedIn-shivam--missar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:Shivamissar06@gmail.com"><img src="https://img.shields.io/badge/Email-Raise%20a%20ticket-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/framedbysm/"><img src="https://img.shields.io/badge/Instagram-framedbysm-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -30,7 +30,7 @@
       <td valign="top">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/info-card-dark.svg" />
-          <img src="./assets/info-card-light.svg" width="490" alt="Role: Technical Consultant @ XMA. Stack: C#, ASP.NET Core, React, SQL." />
+          <img src="./assets/info-card-light.svg" width="490" alt="Role: Developer @ Dotslash. Stack: C#, ASP.NET Core, React, SQL." />
         </picture>
       </td>
     </tr>
@@ -55,7 +55,7 @@ Assigned to: Shivam Missar
 Status:      ✅ Resolved below
 
 Summary:
-  Role:      Technical Consultant @ XMA
+  Role:      Developer @ Dotslash
   Strongest: C# · ASP.NET Core · React · SQL
   Degrees:   BSc Software Engineering (First) · MSc Software Development (Merit)
   Motto:     "Can never be satisfied with good, always have to better."
